@@ -1,0 +1,15 @@
+A) Worksheet – Difference Between var and let
+ 1. Declare a variable inside a block using var. Try accessing it outside the block. What happens?
+ 2. Declare a variable inside a block using let. Try accessing it outside the block. What happens?
+ 3. Create a loop using var and check if the variable is accessible outside the loop.
+ 4. Create a loop using let and check if the variable is accessible outside the loop.
+ 5. Explain in your own words the main differences between var and let in terms of:
+    - Scope (function scope vs block scope)
+    - Hoisting
+    - Re-declaration rules
+
+      
+B) 1. Create variables for firstName and lastName. Combine them into a fullName using template literals.
+   2. Declare two number variables and perform addition, subtraction, multiplication, and division.
+   3. Create a variable that stores the result of checking if one number is greater than another.
+
